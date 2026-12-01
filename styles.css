@@ -971,12 +971,12 @@ img { max-width: 100%; display: block; }
              background: #0b0c0d; cursor: pointer; overflow: hidden; perspective: 1000px; }
 /* Slow turntable tilt on the still: hints it's a 3D model, not a flat photo,
    before a visitor has clicked to load the real viewer. */
-.evo__spin { display: block; transform-style: preserve-3d; animation: evo-turntable 7s ease-in-out infinite; }
+.evo__spin { display: block; transform-style: preserve-3d; animation: evo-turntable 5s ease-in-out infinite; }
 @keyframes evo-turntable {
   0%, 100% { transform: rotateY(0deg); }
-  25%      { transform: rotateY(6deg); }
+  25%      { transform: rotateY(10deg); }
   50%      { transform: rotateY(0deg); }
-  75%      { transform: rotateY(-6deg); }
+  75%      { transform: rotateY(-10deg); }
 }
 .evo__shot img { display: block; width: 100%; height: auto; transition: transform .4s ease-out; }
 .evo__shot:hover img, .evo__shot:focus-visible img { transform: scale(1.03); }
