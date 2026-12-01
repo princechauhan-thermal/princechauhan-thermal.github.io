@@ -166,8 +166,10 @@
       '<div class="evo" id="evo">' +
         '<div class="evo__poster">' +
           '<button class="evo__shot" id="evo-shot" type="button" aria-label="Open the interactive 3D work portfolio">' +
-            '<img src="assets/media/portfolio-preview.jpg" width="880" height="816" loading="lazy" ' +
-              'alt="Block view of the POC battery-swap rack: BTMS and CTMS cooling unit on top, chargers in red, battery packs in purple">' +
+            '<span class="evo__spin">' +
+              '<img src="assets/media/portfolio-preview.jpg" width="880" height="816" loading="lazy" ' +
+                'alt="Block view of the POC battery-swap rack: BTMS and CTMS cooling unit on top, chargers in red, battery packs in purple">' +
+            '</span>' +
             '<span class="evo__play">▶ Explore in 3D</span>' +
           '</button>' +
           '<div class="evo__text">' +
