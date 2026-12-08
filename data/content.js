@@ -148,7 +148,7 @@ window.SITE = {
   ],
 
   contact: {
-    availability: "Open to thermal roles in aerospace and spacecraft.",
+    availability: "Open to thermal roles in electric mobility and renewable energy.",
     updated: "2026-11"
   },
 
