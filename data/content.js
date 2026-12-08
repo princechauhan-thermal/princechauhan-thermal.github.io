@@ -99,7 +99,7 @@ window.SITE = {
   // Straight from the résumé. There is no 2023 employment row: the solar-tree
   // build was an independent project and is listed under Earlier, not here.
   experience: [
-    { year: "2023–present", role: "Thermal engineer", org: "SUN Mobility", place: "Electric Vehicles Dept · Bengaluru" },
+    { year: "2023–Jun 2026", role: "Thermal engineer", org: "SUN Mobility", place: "Electric Vehicles Dept · Bengaluru" },
     { year: "2018–2022", role: "Simulation engineer", org: "GTU Motorsports", place: "Formula Bharat · Gujarat" }
   ],
 
@@ -137,7 +137,7 @@ window.SITE = {
 
   skills: [
     { domain: "Thermal design", tokens: ["BTMS", "CTMS", "heat-load estimation", "coolant-loop sizing", "radiator/chiller selection", "thermal-runaway prevention"] },
-    { domain: "Simulation", tokens: ["ANSYS Fluent", "Siemens NX Space Systems Thermal (spacecraft)", "SolidWorks", "PTC Creo", "FEA"] },
+    { domain: "CAD & analysis", tokens: ["SolidWorks", "PTC Creo", "ANSYS Fluent (CFD, beginner)"] },
     { domain: "Test & validation", tokens: ["chamber testing (−10 to 60 °C)", "IR thermography", "DAQ", "DOE", "RCA"] },
     { domain: "Systems & embedded", tokens: ["ECU simulation", "BMS architecture", "state-machine design", "CAN protocol"] }
   ],
