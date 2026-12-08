@@ -173,7 +173,7 @@ Contact would otherwise never see a person at all.
 `index.html` carries og:/twitter: tags for the link preview card
 (`assets/media/og-card.jpg`). **Both `og:url` and `og:image` must be absolute
 URLs on the real deploy host** — they are set to the live Pages origin.
-If the site ever moves (custom domain, different host), update every absolute-URL tag in index.html, cv/index.html and viewer/index.html
+If the site ever moves (custom domain, different host), update every absolute-URL tag in index.htmland cv/index.html
 or the preview breaks silently.
 A relative path renders no preview image at all, silently. This card is the only
 part of the site that reaches someone who never opens the link, so it matters
