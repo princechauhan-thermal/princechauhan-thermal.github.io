@@ -2,7 +2,7 @@
   // Always open at the top: browsers restore the old scroll position on
   // refresh (and honour #resume etc. left in the URL), which dropped
   // visitors mid-page. In-page nav links still scroll as normal.
-  // A shared deep link (QR code, PDF "View in 3D", #evolution) is honoured on
+  // A shared deep link (QR code, #evolution) is honoured on
   // first arrival; only a refresh drops the hash and returns to the top.
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   var navEntry = performance.getEntriesByType ? performance.getEntriesByType("navigation")[0] : null;
@@ -87,7 +87,7 @@
     if (!btn) return;
     var url = "https://princechauhan-thermal.github.io/";
     var data = { title: "Prince Chauhan · Thermal Engineer",
-                 text: "Prince Chauhan, thermal engineer: battery and charger thermal systems, with an interactive 3D work portfolio.",
+                 text: "Prince Chauhan, thermal engineer: battery and charger thermal systems.",
                  url: url };
     function toast(msg) {
       var t = document.createElement("div");
@@ -155,46 +155,26 @@
       S.next.lines.map(function (t) { return '<p class="next__p">' + t + '</p>'; }).join('') +
     '</div>';
 
-  /* ---- Evolution: the interactive 3D viewer ----
-     Click-to-load: the viewer pulls three.js and the models (POC ~3 MB to
-     start, Pilot ~41 MB when chosen), so nothing downloads until a visitor
-     asks for it. The viewer itself lives at viewer/ and also opens full
-     screen on its own. */
+  /* ---- Evolution: three versions, shown as pictures (no CAD) ----
+     The interactive 3D viewer and its models were removed: the rack CAD is
+     the employer's, so only the redrawn schematics and charts are published. */
+  var evoVersions = [
+    { tag: "V1 · POC · 90 kWh", src: "assets/media/supercharge-loop.svg", cap: "Supercharge coolant loop with DAQ instrumentation", alt: "Schematic of the supercharge coolant loop" },
+    { tag: "V2 · Prototype · 100 kWh", src: "assets/media/btms-capacity.svg", cap: "Chiller capacity, measured vs rated, normalised", alt: "Chart of measured against rated chiller capacity" },
+    { tag: "V3 · Pilot · 110 kWh series", src: "assets/media/architecture-loop.svg", cap: "Platform coolant-loop topology", alt: "Schematic of the platform coolant-loop topology" }
+  ];
   $("evolution").innerHTML =
     '<div class="sect__label">Work portfolio</div>' +
     '<div class="sect__body reveal">' +
-      '<div class="evo" id="evo">' +
-        '<div class="evo__poster">' +
-          '<button class="evo__shot" id="evo-shot" type="button" aria-label="Open the interactive 3D work portfolio">' +
-            '<span class="evo__spin">' +
-              '<img src="assets/media/portfolio-preview.jpg" width="880" height="816" loading="lazy" ' +
-                'alt="Block view of the POC battery-swap rack: BTMS and CTMS cooling unit on top, chargers in red, battery packs in purple">' +
-            '</span>' +
-            '<span class="evo__play">▶ Explore in 3D</span>' +
-          '</button>' +
-          '<div class="evo__text">' +
-          '<div class="evo__kicker">Interactive 3D · block view</div>' +
-          '<div class="evo__title">Work Portfolio</div>' +
-          '<div class="evo__steps"><span>POC</span><i>→</i><span>Prototype</span><i>→</i><span>Pilot</span></div>' +
-          '<p class="evo__line">The battery-swap rack thermal systems I designed, from proof of concept to pilot. ' +
-            'Rotate, explode, and highlight the coolant routing, chargers and BTMS + CTMS unit.</p>' +
-          '<div class="evo__actions">' +
-            '<button class="evo__btn evo__btn--nudge" id="evo-load" type="button">View work portfolio</button>' +
-            '<a class="evo__btn evo__btn--ghost" href="viewer/" target="_blank" rel="noopener">Open full screen</a>' +
-          '</div>' +
-          '<div class="evo__note">Block view: design features hidden to keep the work confidential. ~3 MB to start.</div>' +
-          '</div>' +
-        '</div>' +
+      '<p class="evo__line">The battery-swap rack thermal systems I designed, from proof of concept to pilot. Schematics and measured results only.</p>' +
+      '<div class="evo-static">' +
+      evoVersions.map(function (v) {
+        return '<figure class="plate"><div class="plate__tag">' + v.tag + '</div>' +
+          '<div class="plate__frame"><img src="' + v.src + '" alt="' + v.alt + '" loading="lazy" style="width:100%;height:auto;display:block;background:#fff"></div>' +
+          '<div class="plate__caption">' + v.cap + '</div></figure>';
+      }).join('') +
       '</div>' +
     '</div>';
-  function loadViewer() {
-    var box = document.getElementById("evo");
-    box.innerHTML = '<iframe class="evo__frame" src="viewer/" title="Work portfolio: TMS evolution, interactive 3D" ' +
-      'allow="fullscreen" loading="eager"></iframe>' +
-      '<a class="evo__full" href="viewer/" target="_blank" rel="noopener">Open full screen ↗</a>';
-  }
-  document.getElementById("evo-load").addEventListener("click", loadViewer);
-  document.getElementById("evo-shot").addEventListener("click", loadViewer);
 
   /* ---- Work ---- */
   function figLinks(figs) {
