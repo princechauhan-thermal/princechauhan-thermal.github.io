@@ -243,13 +243,13 @@
     '<div class="sect__label">Projects</div>' +
     '<div class="sect__intro">' +
       '<p class="sect__count">' + (S.projects.length + S.earlier.length) +
-        ' projects · 2018–2025</p>' +
+        ' projects · 2018–2026</p>' +
       '<div class="bom-wrap"><table class="bom"><thead><tr>' +
         '<th>No.</th><th>Project</th><th>Role</th><th>Year</th><th>Fig.</th>' +
       '</tr></thead><tbody>' + bomRows + '</tbody></table></div>' +
     '</div>' +
     blocks +
-    '<div class="sect__earlier reveal" id="TH-05">' +
+    '<div class="sect__earlier reveal" id="earlier-projects">' +
       '<div class="earlier-label">Earlier</div>' +
       '<table class="earlier-table"><tbody>' + earlierRows + '</tbody></table>' +
     '</div>';
