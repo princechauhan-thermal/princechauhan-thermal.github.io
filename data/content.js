@@ -88,6 +88,16 @@ window.SITE = {
       figs: [
         { n: 6, src: "assets/media/sor-states.svg", title: "Operating-mode state machine", caption: "Four modes plus fault state" }
       ]
+    },
+    {
+      code: "TH-05",
+      title: "Spacecraft thermal-control design study",
+      sentence: "Independent conceptual satellite design assignment covering spacecraft configuration, component packaging, thermal requirements and heat-transfer considerations, presented as a design study.",
+      role: "Independent design study",
+      scale: "Concept-level satellite",
+      outcome: "Design presentation completed",
+      year: "2026",
+      figs: []
     }
   ],
 
